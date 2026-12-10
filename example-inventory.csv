@@ -1,0 +1,4 @@
+id,method,evidence,status,summary
+MOB-001,static,MANIFEST-01,confirmed,Training APK declares a backup policy
+MOB-002,runtime,EMU-02,inconclusive,Observed service activity could not be tied to the tested screen
+MOB-003,network,,pending,Traffic review is scheduled
