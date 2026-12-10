@@ -37,6 +37,16 @@ The example returns three observations. The two IDs under `needs_review` corresp
 
 The tool validates fields and produces review counts. The analyst checks whether the referenced evidence supports the observation and assesses security impact.
 
+## More Android security labs
+
+| Lab | What it documents |
+| --- | --- |
+| [APK static analysis with JADX, dex2jar, and JD-GUI](https://github.com/youness-lahdiri01/LAB-4-Analyse-statique-d-un-APK-avec-JADX-GUI-dex2jar-JD-GUI) | Review of application code and APK structure using Java decompilation tools. |
+| [Android surface review with Drozer](https://github.com/youness-lahdiri01/Analyse-de-surface-d-attaque-Android-avec-Drozer-audit-d-fensif-en-environnement-autoris-) | Defensive review of Android components exposed by an application in an authorized lab. |
+| [Mobile posture review with BeVigil and Yaazhini](https://github.com/youness-lahdiri01/Analyse-de-posture-et-exposition-d-applications-mobiles-avec-BeVigil-et-Yaazhini) | Review of mobile application exposure and security posture using two analysis tools. |
+| [Mobexler lab setup](https://github.com/youness-lahdiri01/Mise-en-place-du-lab-Mobexler-snapshot-clean-) | Setup of a mobile testing environment with a clean snapshot for repeatable lab sessions. |
+| [Frida installation guide](https://github.com/youness-lahdiri01/Guide-d-installation-de-Frida) | Setup of the instrumentation tooling used to observe applications in an Android lab. |
+
 ## Repository files
 
 | File | Purpose |
